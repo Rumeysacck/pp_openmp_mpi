@@ -1,0 +1,5 @@
+/Users/rumeysacicek/Desktop/Paralel_Proje/build/CMakeFiles/serial_app.dir
+/Users/rumeysacicek/Desktop/Paralel_Proje/build/CMakeFiles/openmp_app.dir
+/Users/rumeysacicek/Desktop/Paralel_Proje/build/CMakeFiles/mpi_app.dir
+/Users/rumeysacicek/Desktop/Paralel_Proje/build/CMakeFiles/edit_cache.dir
+/Users/rumeysacicek/Desktop/Paralel_Proje/build/CMakeFiles/rebuild_cache.dir
